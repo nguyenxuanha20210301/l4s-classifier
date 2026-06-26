@@ -1,0 +1,24 @@
+{
+  "features": [
+    "total_bytes",
+    "min_size",
+    "max_size",
+    "sum_iat_ns"
+  ],
+  "nodes": [
+    {
+      "feature": 2,
+      "threshold": 840,
+      "left": 1,
+      "right": 2
+    },
+    {
+      "feature": -1,
+      "value": 1
+    },
+    {
+      "feature": -1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+11: midh1@if12: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 xdp qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether fe:2a:24:0a:08:3f brd ff:ff:ff:ff:ff:ff link-netns h1
+    prog/xdp id 112 name xdp_pass_prog tag 3fed666785a57e53 jited 

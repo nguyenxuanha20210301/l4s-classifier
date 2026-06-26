@@ -1,0 +1,23 @@
+Environment manifest
+generated_utc: 2026-06-26T12:05:12Z
+
+[host]
+distro:  Ubuntu 25.10
+kernel:  6.17.0-40-generic
+arch:    x86_64
+
+[toolchain]
+tc:       tc utility, iproute2-7.1.0, libbpf 1.6.2
+tc_path:  /usr/local/sbin/tc
+ip:       ip utility, iproute2-7.1.0, libbpf 1.6.2
+clang:    Ubuntu clang version 20.1.8 (0ubuntu4)
+bpftool:  bpftool v7.7.0
+gcc:      gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0
+python3:  Python 3.13.7
+
+[kernel modules]
+sch_dualpi2: present
+tcp_dctcp: present
+
+[congestion control available]
+reno cubic dctcp

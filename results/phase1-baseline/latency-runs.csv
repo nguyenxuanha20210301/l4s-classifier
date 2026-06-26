@@ -1,0 +1,11 @@
+condition,rep,rtt_p50_ms,rtt_p99_ms,rtt_max_ms,bulk_mbps,probe_count
+without_marker,1,20.350,35.966,50.300,67.4,532
+with_marker,1,20.100,21.474,22.200,86.8,527
+without_marker,2,20.900,41.166,54.300,76.4,540
+with_marker,2,20.100,21.770,22.400,76.6,531
+without_marker,3,20.500,53.090,65.500,67.5,546
+with_marker,3,20.100,21.867,24.900,83.9,534
+without_marker,4,32.800,44.555,51.900,93.4,566
+with_marker,4,20.100,21.769,23.500,90.7,532
+without_marker,5,22.600,41.580,52.300,79.2,581
+with_marker,5,20.200,22.000,23.000,64.2,552

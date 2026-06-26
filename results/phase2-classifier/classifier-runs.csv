@@ -1,0 +1,10 @@
+condition,rep,rtt_p50_ms,rtt_p99_ms,probe_count
+baseline,1,20.853,39.610,185
+ideal_marker,1,20.355,21.980,185
+real_classifier,1,20.287,22.239,185
+baseline,2,31.680,38.974,185
+ideal_marker,2,20.344,22.147,185
+real_classifier,2,20.320,20.995,185
+baseline,3,20.596,39.087,185
+ideal_marker,3,20.335,21.967,185
+real_classifier,3,20.368,21.530,185
